@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/*.py": {
+      "includeFiles": "backend/**/*.py",
+      "maxDuration": 60
+    }
+  }
+}

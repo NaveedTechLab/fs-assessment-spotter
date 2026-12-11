@@ -1,0 +1,9 @@
+.venv
+node_modules
+dist
+staticfiles
+tmp
+.npm-cache
+*.log
+*.pdf
+**/__pycache__
