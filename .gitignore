@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+.npm-cache/
+tmp/
+mcp-shell.log
+*.sqlite3
+test-results/
+staticfiles/
+/fs-assessment-spotter.pdf
